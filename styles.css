@@ -57,6 +57,7 @@ h2 {
 .btn {
     display: flex;
     align-items: center;
+    cursor: pointer;
     gap: 8px;
     padding: 8px;
     border-radius: 8px;
