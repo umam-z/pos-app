@@ -58,7 +58,7 @@
           </svg>
         </button>
       </form>
-      <button class="btn cart-toggle">
+      <button class="btn btn--cart">
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
           class="lucide lucide-shopping-cart preview-icon">
@@ -70,6 +70,194 @@
         <span class="cart-toggle__count">0</span>
       </button>
     </header>
+    <section class="products" aria-labelledby="products-title">
+      <div class="products__header">
+        <h1 class="products__title" id="products-title">Produk</h1>
+        <a class="btn btn--primary products__create" href="./product-create.html">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-plus preview-icon">
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+          <span>Buat produk</span>
+
+        </a>
+      </div>
+      <div class="category-filter" role="group" aria-label="Filter kategori produk">
+        <button class="category-filter__button category-filter__button--active" type="button" aria-pressed="true">
+          Semua
+        </button>
+        <button class="category-filter__button" type="button" aria-pressed="false">
+          Minuman
+        </button>
+        <button class="category-filter__button" type="button" aria-pressed="false">
+          Makanan
+        </button>
+      </div>
+      <ul class="products__list">
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+        <li class="products__item">
+          <article class="product-card">
+            <img class="product-card__image" src="./npk.jpg" alt="Kopi susu" />
+            <h3 class="product-card__name">Kopi Susu</h3>
+            <p class="product-card__price">Rp18.000</p>
+            <button class="btn btn--card" type="button">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-shopping-cart preview-icon">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg><span>Tambah</span></button>
+          </article>
+        </li>
+      </ul>
+    </section>
   </main>
   <script src="./main.js"></script>
 </body>
